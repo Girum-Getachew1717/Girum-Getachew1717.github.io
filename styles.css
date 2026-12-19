@@ -122,6 +122,15 @@ a {
   font-weight: 700;
 }
 
+.brand-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
 .accent {
   color: var(--accent);
 }
