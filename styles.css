@@ -827,6 +827,12 @@ h2 {
   gap: 0.65rem;
 }
 
+.more-links li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 .more-links a {
   display: inline-block;
   padding: 0.45rem 0.85rem;
