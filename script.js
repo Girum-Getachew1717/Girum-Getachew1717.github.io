@@ -151,15 +151,15 @@ function replyFor(question) {
     return "Girum's strongest projects are the AI-Powered Evangadi Forum (React, Express, MySQL, JWT, RAG document search), a ChatGPT-Style AI Assistant (Gemini API + MySQL), a Netflix Clone, and an Apple React app with routing and MySQL.";
   }
   if (q.includes("skill") || q.includes("stack") || q.includes("tech") || q.includes("language")) {
-    return "His core stack is JavaScript, React, Node.js, Express, and MySQL, plus C++ and Python from his Computer Science coursework at UAA.";
+    return "Her core stack is JavaScript, React, Node.js, Express, and MySQL, plus C++ and Python from her Computer Science coursework at UAA.";
   }
   if (q.includes("educat") || q.includes("school") || q.includes("uaa") || q.includes("course")) {
     return "Girum is pursuing a B.S. in Computer Science at the University of Alaska Anchorage (expected June 2028), with completed coursework in Python, C++ I & II, Hardware Concepts, Discrete Math, and Calculus I & II.";
   }
   if (q.includes("contact") || q.includes("email") || q.includes("phone") || q.includes("hire") || q.includes("intern")) {
-    return "Girum is open to software internships! Email him at girumgetachew157@gmail.com, call (907) 720-8245, or check github.com/Girum-Getachew1717.";
+    return "Girum is open to software internships! Email her at girumgetachew157@gmail.com, call (907) 720-8245, or check github.com/Girum-Getachew1717.";
   }
-  return "Girum Tegegn is a CS student at UAA building full-stack React, Node.js, and MySQL apps. Try asking about his strongest projects, tech stack, education, or contact info!";
+  return "Girum Tegegn is a CS student at UAA building full-stack React, Node.js, and MySQL apps. Try asking about her strongest projects, tech stack, education, or contact info!";
 }
 
 function addMsg(text, who) {
