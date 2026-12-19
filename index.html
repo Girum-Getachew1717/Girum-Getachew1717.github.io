@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Girum Tegegn | Computer Science Student &amp; Software Developer</title>
-  <meta name="description" content="Portfolio of Girum Tegegn, a Computer Science student at the University of Alaska Anchorage. Full-stack projects, C++ coursework, Python, JavaScript, React, Node.js, and MySQL.">
+  <title>Girum Tegegn | Full-Stack Developer &amp; CS Student</title>
+  <meta name="description" content="Portfolio of Girum Tegegn, a Computer Science student at the University of Alaska Anchorage building full-stack applications with React, Node.js, MySQL, C++, and Python.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
-  <meta property="og:title" content="Girum Tegegn | Computer Science Student">
-  <meta property="og:description" content="Full-stack projects, C++ 2 coursework, Python, React, Node.js, and MySQL.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+  <meta property="og:title" content="Girum Tegegn | Full-Stack Developer &amp; CS Student">
+  <meta property="og:description" content="Full-stack web applications, React, Node.js, MySQL, C++, and Python coursework at UAA.">
   <meta property="og:type" content="website">
 </head>
 <body>
@@ -19,291 +19,465 @@
 
   <header class="site-header" id="top">
     <div class="wrap header-inner">
-      <a class="brand" href="#top">
+      <a class="brand" href="#top" aria-label="Girum Tegegn, back to top">
         <span class="brand-mark">GT</span>
-        <span>Girum Tegegn</span>
+        <span class="brand-text">girum<span class="accent">.dev</span></span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#coursework">Coursework</a>
-        <a href="#training">Training</a>
-        <a href="#experience">Education</a>
+        <a href="#journey">Journey</a>
         <a href="#contact">Contact</a>
       </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main">
+    <!-- HERO -->
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Computer Science · University of Alaska Anchorage</p>
-          <h1>Girum Tegegn</h1>
-          <p class="lede">I build practical software with JavaScript, React, Node.js, and MySQL, and I strengthen that work with C++ and Python.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">View projects</a>
-            <a class="btn btn-ghost" href="https://github.com/Girum-Getachew1717" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="btn btn-ghost" href="#contact">Contact</a>
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="status-badge reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Open to Software Engineering Internships</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Hi, I’m <span class="gradient-text">Girum Tegegn</span>
+        </h1>
+
+        <p class="hero-role reveal" aria-live="polite">
+          I’m a <span class="typed-role" id="typed-role">Full-Stack Developer</span><span class="cursor-caret" aria-hidden="true">|</span>
+        </p>
+
+        <p class="hero-lede reveal">
+          Computer Science student at the <strong>University of Alaska Anchorage</strong> building practical, full-stack web applications with React, Node.js, Express, and MySQL — backed by C++ and Python coursework.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#projects">
+            <span>View Projects</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn-secondary" href="#contact">Let’s Talk</a>
+          <a class="btn btn-ghost" href="https://github.com/Girum-Getachew1717" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat-card">
+            <strong>7+</strong>
+            <span>Featured Projects</span>
           </div>
-          <ul class="hero-meta">
-            <li>Anchorage, Alaska</li>
-            <li>B.S. Computer Science, expected June 2028</li>
-            <li>Open to software internships</li>
-          </ul>
-          <div class="hero-stats">
-            <div><strong>Programming</strong><span>I and II completed</span></div>
-            <div><strong>Python</strong><span>Introduction to Computer Science</span></div>
-            <div><strong>Full-stack</strong><span>React, Node.js, MySQL</span></div>
+          <div class="stat-card">
+            <strong>B.S. CS</strong>
+            <span>UAA · Expected June 2028</span>
+          </div>
+          <div class="stat-card">
+            <strong>Full-Stack</strong>
+            <span>React · Node · MySQL</span>
+          </div>
+          <div class="stat-card">
+            <strong>C++ &amp; Python</strong>
+            <span>Core CS Coursework</span>
           </div>
         </div>
+
+        <a class="scroll-cue" href="#about" aria-label="Scroll to About section">
+          <span>Scroll to explore</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+        </a>
       </div>
     </section>
 
+    <!-- ABOUT -->
     <section class="section" id="about">
-      <div class="wrap about-grid">
-        <div>
-          <p class="eyebrow">About</p>
-          <h2>A student developer focused on real projects</h2>
+      <div class="wrap">
+        <div class="section-header reveal">
+          <p class="eyebrow">Get to Know Me</p>
+          <h2>A student developer focused on real, working software</h2>
         </div>
-        <div class="about-copy">
-          <p>I am a Computer Science student at the University of Alaska Anchorage. I have completed Introduction to Computer Science, Computer Programming I, and Computer Programming II. Alongside that coursework, I build full-stack projects with React, Node.js, APIs, authentication, and MySQL.</p>
-          <p>I am looking for a software internship where I can contribute to a team and keep growing as a developer.</p>
-          <dl class="facts">
-            <div>
-              <dt>Degree</dt>
-              <dd>B.S. Computer Science</dd>
-            </div>
-            <div>
-              <dt>University</dt>
-              <dd>University of Alaska Anchorage</dd>
-            </div>
-            <div>
-              <dt>Graduation</dt>
-              <dd>Expected June 2028</dd>
-            </div>
-            <div>
-              <dt>Location</dt>
-              <dd>Anchorage, AK</dd>
-            </div>
-          </dl>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I’m a Computer Science student at the <strong>University of Alaska Anchorage</strong> who enjoys turning ideas into clean, practical web applications. Through my university coursework, I have completed Introduction to Computer Science (Python), Computer Programming I, Computer Programming II (object-oriented C++), Computer Hardware Concepts, and Discrete Mathematics.
+            </p>
+            <p>
+              Alongside my degree, I build full-stack projects with React, Node.js, Express, REST APIs, JWT authentication, and MySQL — from an AI-powered community forum with RAG document search to a ChatGPT-style assistant and responsive React interfaces.
+            </p>
+            <p>
+              I am actively looking for a <strong>software engineering internship</strong> where I can contribute to a team, write maintainable code, and keep growing as a developer.
+            </p>
+          </div>
+
+          <div class="info-card reveal">
+            <h3>Quick Facts</h3>
+            <dl class="facts">
+              <div>
+                <dt>Name</dt>
+                <dd>Girum Tegegn</dd>
+              </div>
+              <div>
+                <dt>University</dt>
+                <dd>University of Alaska Anchorage</dd>
+              </div>
+              <div>
+                <dt>Degree</dt>
+                <dd>B.S. Computer Science (Expected June 2028)</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Anchorage, AK</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:girumgetachew157@gmail.com">girumgetachew157@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>Availability</dt>
+                <dd class="accent-text">Open to internships</dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- SKILLS -->
     <section class="section section-alt" id="skills">
       <div class="wrap">
-        <p class="eyebrow">Skills</p>
-        <h2>Languages, tools, and strengths</h2>
+        <div class="section-header reveal">
+          <p class="eyebrow">Technical Proficiency</p>
+          <h2>What I bring to the table</h2>
+          <p class="section-sub">A practical toolkit spanning full-stack web development, databases, and computer science fundamentals.</p>
+        </div>
+
         <div class="skill-grid">
-          <article>
+          <article class="glass-card reveal">
+            <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
             <h3>Languages</h3>
             <ul class="pills">
-              <li>Python</li>
+              <li>JavaScript (ES6+)</li>
               <li>C++</li>
-              <li>JavaScript</li>
+              <li>Python</li>
               <li>SQL</li>
-              <li>HTML</li>
-              <li>CSS</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
             </ul>
           </article>
-          <article>
-            <h3>Web and backend</h3>
+
+          <article class="glass-card reveal">
+            <div class="card-icon" aria-hidden="true">⚡</div>
+            <h3>Frontend</h3>
             <ul class="pills">
               <li>React</li>
-              <li>Node.js</li>
-              <li>Express</li>
-              <li>REST APIs</li>
-              <li>JWT authentication</li>
+              <li>React Router</li>
+              <li>Vite</li>
               <li>Bootstrap</li>
               <li>jQuery</li>
+              <li>Responsive Design</li>
             </ul>
           </article>
-          <article>
-            <h3>Data and tools</h3>
+
+          <article class="glass-card reveal">
+            <div class="card-icon" aria-hidden="true">⚙</div>
+            <h3>Backend &amp; Data</h3>
             <ul class="pills">
+              <li>Node.js</li>
+              <li>Express</li>
               <li>MySQL</li>
-              <li>Git</li>
-              <li>GitHub</li>
-              <li>VS Code</li>
-              <li>Vite</li>
-              <li>Windows</li>
+              <li>REST APIs</li>
+              <li>JWT Auth</li>
+              <li>Gemini API / RAG</li>
             </ul>
           </article>
-          <article>
-            <h3>Professional strengths</h3>
+
+          <article class="glass-card reveal">
+            <div class="card-icon" aria-hidden="true">🛠</div>
+            <h3>Tools &amp; Strengths</h3>
             <ul class="pills">
-              <li>Problem solving</li>
+              <li>Git &amp; GitHub</li>
+              <li>VS Code</li>
+              <li>Problem Solving</li>
               <li>Teamwork</li>
-              <li>Organization</li>
-              <li>Clear communication</li>
-              <li>Digital logic</li>
+              <li>Clear Communication</li>
+              <li>Digital Logic</li>
             </ul>
           </article>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <div class="pillar">
+            <h4>Clean, Maintainable Code</h4>
+            <p>Structured components, clear separation of concerns, and readable APIs built with best practices.</p>
+          </div>
+          <div class="pillar">
+            <h4>Responsive Design</h4>
+            <p>Interfaces that adapt smoothly across desktop, tablet, and mobile screens with accessible navigation.</p>
+          </div>
+          <div class="pillar">
+            <h4>Full-Stack Thinking</h4>
+            <p>Comfortable connecting frontend state to Express routes, authentication, and relational MySQL schemas.</p>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- PROJECTS -->
     <section class="section" id="projects">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-header-row reveal">
           <div>
-            <p class="eyebrow">Projects</p>
+            <p class="eyebrow">Featured Projects</p>
             <h2>Selected work</h2>
+            <p class="section-sub">Each project links to its GitHub repository with setup instructions for running locally.</p>
           </div>
-          <p class="section-note">Each project links to its GitHub repository, with setup instructions for running the work locally.</p>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="fullstack">Full-Stack</button>
+            <button class="filter-btn" type="button" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" type="button" data-filter="backend">Backend &amp; JS</button>
+          </div>
         </div>
 
-        <div class="project-grid">
-          <article class="project featured">
-            <img src="assets/forum.jpg" alt="Evangadi Forum homepage with search and course RAG features">
+        <div class="project-grid" id="project-grid">
+          <article class="project-card featured reveal" data-category="fullstack">
+            <div class="project-media">
+              <img src="assets/forum.jpg" alt="Evangadi Forum homepage with search and course RAG features" loading="lazy">
+              <span class="project-badge">Featured · Full-Stack</span>
+            </div>
             <div class="project-body">
-              <p class="project-kicker">Full-stack · Featured</p>
               <h3>AI-Powered Evangadi Forum</h3>
-              <p>A community forum with registration, login, questions, answers, similar-question recommendations, and document search. The React frontend talks to an Express API secured with JWT and backed by MySQL.</p>
+              <p>A full-stack community Q&amp;A platform with user registration, JWT authentication, questions, answers, similar-question recommendations, and RAG document upload and search backed by MySQL.</p>
               <ul class="pills">
                 <li>React</li>
                 <li>Node.js</li>
                 <li>Express</li>
                 <li>MySQL</li>
                 <li>JWT</li>
+                <li>RAG / AI</li>
               </ul>
-              <a href="https://github.com/Girum-Getachew1717/evangadi-phase4-week3-evangadi-forum" target="_blank" rel="noopener noreferrer">View repository</a>
+              <div class="project-links">
+                <a class="repo-link" href="https://github.com/Girum-Getachew1717/evangadi-phase4-week3-evangadi-forum" target="_blank" rel="noopener noreferrer">
+                  <span>Source Code</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="project">
-            <img src="assets/chatgpt.jpg" alt="ChatGPT-style assistant conversation screen">
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-media">
+              <img src="assets/chatgpt.jpg" alt="ChatGPT-style assistant conversation screen" loading="lazy">
+              <span class="project-badge">Full-Stack</span>
+            </div>
             <div class="project-body">
-              <p class="project-kicker">Full-stack</p>
-              <h3>ChatGPT-style assistant</h3>
-              <p>A chat application with a React interface, Express API, saved conversation history in MySQL, and Gemini-generated replies.</p>
+              <h3>ChatGPT-Style AI Assistant</h3>
+              <p>A full-stack chat application with a React interface, Express API, persistent conversation history stored in MySQL, and Gemini-powered responses.</p>
               <ul class="pills">
                 <li>React</li>
                 <li>Express</li>
                 <li>MySQL</li>
                 <li>Gemini API</li>
               </ul>
-              <a href="https://github.com/Girum-Getachew1717/evangadi-phase4-week2-chatgpt-clone" target="_blank" rel="noopener noreferrer">View repository</a>
+              <div class="project-links">
+                <a class="repo-link" href="https://github.com/Girum-Getachew1717/evangadi-phase4-week2-chatgpt-clone" target="_blank" rel="noopener noreferrer">
+                  <span>Source Code</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="project">
-            <img src="assets/netflix.jpg" alt="Netflix clone homepage with featured banner and movie rows">
+          <article class="project-card reveal" data-category="frontend">
+            <div class="project-media">
+              <img src="assets/netflix.jpg" alt="Netflix clone homepage with featured banner and movie rows" loading="lazy">
+              <span class="project-badge">Frontend</span>
+            </div>
             <div class="project-body">
-              <p class="project-kicker">Frontend</p>
-              <h3>Netflix clone</h3>
-              <p>A React and Vite streaming homepage with routing, a featured banner, movie rows, and local poster images.</p>
+              <h3>Netflix Clone</h3>
+              <p>A responsive React and Vite streaming homepage featuring client-side routing, a hero banner, categorized movie rows, and custom poster layouts.</p>
               <ul class="pills">
                 <li>React</li>
                 <li>Vite</li>
                 <li>React Router</li>
               </ul>
-              <a href="https://github.com/Girum-Getachew1717/evangadi-phase4-week1-netflix-clone" target="_blank" rel="noopener noreferrer">View repository</a>
+              <div class="project-links">
+                <a class="repo-link" href="https://github.com/Girum-Getachew1717/evangadi-phase4-week1-netflix-clone" target="_blank" rel="noopener noreferrer">
+                  <span>Source Code</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="project">
-            <img src="assets/menu.jpg" alt="Evangadi Menu page with food cards, prices, and descriptions">
-            <div class="project-body">
-              <p class="project-kicker">React</p>
-              <h3>Evangadi Menu</h3>
-              <p>A React menu page built with class components. Each dish is rendered from menu data with an image, title, price, and description.</p>
-              <ul class="pills">
-                <li>React</li>
-                <li>Class components</li>
-                <li>CSS modules</li>
-              </ul>
-              <a href="https://github.com/Girum-Getachew1717/EvangadiMenu" target="_blank" rel="noopener noreferrer">View repository</a>
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-media">
+              <img src="assets/apple.jpg" alt="Apple React homepage with iPad Pro hero section" loading="lazy">
+              <span class="project-badge">React &amp; APIs</span>
             </div>
-          </article>
-
-          <article class="project">
-            <img src="assets/apple.jpg" alt="Apple React homepage with iPad Pro hero section">
             <div class="project-body">
-              <p class="project-kicker">React and APIs</p>
-              <h3>Apple React with routing and MySQL</h3>
-              <p>An Apple-style React app using functional components, React Router, a YouTube API integration, and a MySQL products API.</p>
+              <h3>Apple React with Routing &amp; MySQL</h3>
+              <p>An Apple-style React web app built with functional components, React Router navigation, YouTube Data API integration, and a MySQL products API.</p>
               <ul class="pills">
                 <li>React</li>
                 <li>React Router</li>
+                <li>YouTube API</li>
                 <li>MySQL</li>
               </ul>
-              <a href="https://github.com/Girum-Getachew1717/ReactAPIandRouting" target="_blank" rel="noopener noreferrer">View repository</a>
+              <div class="project-links">
+                <a class="repo-link" href="https://github.com/Girum-Getachew1717/ReactAPIandRouting" target="_blank" rel="noopener noreferrer">
+                  <span>Source Code</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="project">
-            <img src="assets/mysql.jpg" alt="MySQL product form for adding an Apple product">
+          <article class="project-card reveal" data-category="frontend">
+            <div class="project-media">
+              <img src="assets/menu.jpg" alt="Evangadi Menu page with food cards, prices, and descriptions" loading="lazy">
+              <span class="project-badge">React</span>
+            </div>
             <div class="project-body">
-              <p class="project-kicker">Backend</p>
-              <h3>MySQL product form</h3>
-              <p>Node.js practice that connects to MySQL, creates product tables, and saves new products from an HTML form.</p>
+              <h3>Evangadi Menu</h3>
+              <p>A React menu application built with class components, rendering each dish dynamically from structured menu data with images, prices, and CSS Modules.</p>
+              <ul class="pills">
+                <li>React</li>
+                <li>Class Components</li>
+                <li>CSS Modules</li>
+              </ul>
+              <div class="project-links">
+                <a class="repo-link" href="https://github.com/Girum-Getachew1717/EvangadiMenu" target="_blank" rel="noopener noreferrer">
+                  <span>Source Code</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="backend">
+            <div class="project-media">
+              <img src="assets/mysql.jpg" alt="MySQL product form for adding an Apple product" loading="lazy">
+              <span class="project-badge">Backend</span>
+            </div>
+            <div class="project-body">
+              <h3>MySQL Product Form</h3>
+              <p>A Node.js and Express backend that connects to MySQL, creates relational product tables, and inserts new products submitted from an HTML form.</p>
               <ul class="pills">
                 <li>Node.js</li>
                 <li>Express</li>
                 <li>MySQL</li>
               </ul>
-              <a href="https://github.com/Girum-Getachew1717/evangadi-phase3-week16-mysql" target="_blank" rel="noopener noreferrer">View repository</a>
+              <div class="project-links">
+                <a class="repo-link" href="https://github.com/Girum-Getachew1717/evangadi-phase3-week16-mysql" target="_blank" rel="noopener noreferrer">
+                  <span>Source Code</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="project">
-            <img src="assets/snake.jpg" alt="Snake game board with score and moving snake">
+          <article class="project-card reveal" data-category="backend">
+            <div class="project-media">
+              <img src="assets/snake.jpg" alt="Snake game board with score and moving snake" loading="lazy">
+              <span class="project-badge">JavaScript</span>
+            </div>
             <div class="project-body">
-              <p class="project-kicker">JavaScript</p>
-              <h3>Snake game</h3>
-              <p>A browser game built with HTML canvas and JavaScript, covering movement, collision, scoring, and game state.</p>
+              <h3>Snake Game</h3>
+              <p>A classic browser game built with HTML5 Canvas and vanilla JavaScript, implementing keyboard controls, collision detection, scoring, and game state.</p>
               <ul class="pills">
                 <li>JavaScript</li>
-                <li>Canvas</li>
-                <li>HTML/CSS</li>
+                <li>HTML Canvas</li>
+                <li>CSS</li>
               </ul>
-              <a href="https://github.com/Girum-Getachew1717/evangadi-phase2-snake-game" target="_blank" rel="noopener noreferrer">View repository</a>
+              <div class="project-links">
+                <a class="repo-link" href="https://github.com/Girum-Getachew1717/evangadi-phase2-snake-game" target="_blank" rel="noopener noreferrer">
+                  <span>Source Code</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
             </div>
           </article>
         </div>
 
-        <div class="more-work">
-          <h3>More Evangadi work</h3>
-          <ul>
-            <li><a href="https://github.com/Girum-Getachew1717/Apple-React-Functional-Component" target="_blank" rel="noopener noreferrer">Apple homepage rebuilt with React functional components</a></li>
-            <li><a href="https://github.com/Girum-Getachew1717/evangadi-week6-apple-bootstrap" target="_blank" rel="noopener noreferrer">Apple homepage with Bootstrap</a></li>
-            <li><a href="https://github.com/Girum-Getachew1717/evangadi-phase2-week13-jquery-footer" target="_blank" rel="noopener noreferrer">Responsive Apple footer accordion with jQuery</a></li>
-            <li><a href="https://github.com/Girum-Getachew1717/evangadi-phase2-week11-algorithms" target="_blank" rel="noopener noreferrer">JavaScript algorithm practice</a></li>
-            <li><a href="https://github.com/Girum-Getachew1717/evangadi-phase2-week12-dom" target="_blank" rel="noopener noreferrer">DOM manipulation and JavaScript events</a></li>
-            <li><a href="https://github.com/Girum-Getachew1717" target="_blank" rel="noopener noreferrer">Full GitHub profile</a></li>
+        <div class="more-work reveal">
+          <div class="more-work-head">
+            <h3>More Practice &amp; Repositories</h3>
+            <a class="repo-link" href="https://github.com/Girum-Getachew1717" target="_blank" rel="noopener noreferrer">
+              <span>View all on GitHub</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <ul class="more-links">
+            <li><a href="https://github.com/Girum-Getachew1717/Apple-React-Functional-Component" target="_blank" rel="noopener noreferrer">Apple Homepage (React Functional Components)</a></li>
+            <li><a href="https://github.com/Girum-Getachew1717/evangadi-week6-apple-bootstrap" target="_blank" rel="noopener noreferrer">Apple Homepage with Bootstrap</a></li>
+            <li><a href="https://github.com/Girum-Getachew1717/evangadi-phase2-week13-jquery-footer" target="_blank" rel="noopener noreferrer">Responsive Apple Footer Accordion (jQuery)</a></li>
+            <li><a href="https://github.com/Girum-Getachew1717/evangadi-phase2-week11-algorithms" target="_blank" rel="noopener noreferrer">JavaScript Algorithm Practice</a></li>
+            <li><a href="https://github.com/Girum-Getachew1717/evangadi-phase2-week12-dom" target="_blank" rel="noopener noreferrer">DOM Manipulation &amp; JS Events</a></li>
           </ul>
         </div>
       </div>
     </section>
 
+    <!-- COURSEWORK -->
     <section class="section section-alt" id="coursework">
       <div class="wrap">
-        <p class="eyebrow">Coursework</p>
-        <h2>Relevant coursework</h2>
-        <p class="course-intro">Completed computer science courses, with the mathematics courses that support the degree.</p>
+        <div class="section-header reveal">
+          <p class="eyebrow">Academic Foundation</p>
+          <h2>Computer Science coursework at UAA</h2>
+          <p class="section-sub">Completed CS and Mathematics courses supporting my B.S. in Computer Science.</p>
+        </div>
+
         <div class="course-grid">
-          <article>
-            <h3>Object-oriented C++</h3>
-            <p>Computer Programming II. Classes, inheritance, virtual functions, operator overloading, and separate header and implementation files, including a Complex number class and a predator-prey simulation.</p>
+          <article class="glass-card reveal">
+            <h3>Object-Oriented C++</h3>
+            <p>Classes, inheritance, virtual functions, operator overloading, and separate header/implementation files — including a Complex number class and a predator-prey simulation.</p>
           </article>
-          <article>
-            <h3>Data structures</h3>
+          <article class="glass-card reveal">
+            <h3>Data Structures</h3>
             <p>Linked lists, circular linked lists, STL map and vector combinations, and a bounds-checked array template with custom exceptions.</p>
           </article>
-          <article>
-            <h3>Algorithms and problem solving</h3>
-            <p>Maze generation and solving, recursive search, selection sort, file processing, and debugging out-of-bounds array errors.</p>
+          <article class="glass-card reveal">
+            <h3>Algorithms &amp; Problem Solving</h3>
+            <p>Maze generation and solving, recursive search, selection sort, file processing, and debugging memory and array-bounds errors.</p>
           </article>
-          <article>
-            <h3>Foundations and hardware</h3>
+          <article class="glass-card reveal">
+            <h3>Foundations &amp; Hardware</h3>
             <p>Python in Introduction to Computer Science, programming fundamentals in Computer Programming I, and digital logic in Computer Hardware Concepts.</p>
           </article>
         </div>
-        <ul class="course-list">
+
+        <ul class="course-chips reveal">
           <li><strong>CSCE A101</strong><span>Introduction to Computer Science</span></li>
           <li><strong>CSCE A201</strong><span>Computer Programming I</span></li>
           <li><strong>CSCE A211</strong><span>Computer Programming II</span></li>
@@ -315,63 +489,115 @@
       </div>
     </section>
 
-    <section class="section" id="training">
+    <!-- JOURNEY / EDUCATION & TRAINING -->
+    <section class="section" id="journey">
       <div class="wrap">
-        <p class="eyebrow">Training</p>
-        <h2>From web basics to full-stack applications</h2>
-        <div class="path-grid">
-          <article>
-            <p class="time">Phase 1</p>
-            <h3>HTML, CSS, and Bootstrap</h3>
-            <p>Built responsive pages, media queries, and Bootstrap layouts, including Apple and portfolio sites.</p>
-          </article>
-          <article>
-            <p class="time">Phase 2</p>
-            <h3>JavaScript</h3>
-            <p>Practiced functions, objects, DOM events, algorithms, and small browser projects such as the Snake game.</p>
-          </article>
-          <article>
-            <p class="time">Phase 3</p>
-            <h3>Node.js, Express, and MySQL</h3>
-            <p>Connected servers to databases, created tables, and saved form data through Express routes.</p>
-          </article>
-          <article>
-            <p class="time">Phase 4</p>
-            <h3>React applications</h3>
-            <p>Built the Netflix clone, ChatGPT-style assistant, and Evangadi Forum with authentication and APIs.</p>
-          </article>
+        <div class="section-header reveal">
+          <p class="eyebrow">Education &amp; Training</p>
+          <h2>My development journey</h2>
         </div>
-      </div>
-    </section>
 
-    <section class="section" id="experience">
-      <div class="wrap experience-grid">
-        <div>
-          <p class="eyebrow">Education</p>
-          <h2>Computer Science at UAA</h2>
-        </div>
         <div class="timeline">
-          <article>
-            <p class="time">Expected June 2028</p>
-            <h3>Bachelor of Science, Computer Science</h3>
-            <p>University of Alaska Anchorage, Anchorage, AK</p>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">Expected June 2028</span>
+              <h3>B.S. in Computer Science</h3>
+              <p class="timeline-org">University of Alaska Anchorage · Anchorage, AK</p>
+              <p>Building strong foundations in C++, Python, data structures, algorithms, hardware concepts, and discrete mathematics.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">Phase 4 · Full-Stack React &amp; AI</span>
+              <h3>Full-Stack Applications</h3>
+              <p class="timeline-org">Evangadi Full-Stack Web Development</p>
+              <p>Built the AI-Powered Evangadi Forum (JWT, MySQL, RAG), ChatGPT-style assistant (Gemini API), and Netflix clone with React and Vite.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">Phase 3 · Backend &amp; Databases</span>
+              <h3>Node.js, Express &amp; MySQL</h3>
+              <p class="timeline-org">Evangadi Full-Stack Web Development</p>
+              <p>Built REST APIs, connected Express servers to MySQL databases, and integrated React routing with backend product endpoints.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">Phases 1 &amp; 2 · Web Foundations</span>
+              <h3>HTML, CSS, Bootstrap &amp; JavaScript</h3>
+              <p class="timeline-org">Evangadi Full-Stack Web Development</p>
+              <p>Mastered responsive layouts, media queries, Bootstrap, DOM manipulation, jQuery, JavaScript algorithms, and Canvas game development.</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section contact" id="contact">
-      <div class="wrap contact-grid">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Let’s talk about an internship or project</h2>
-          <p>The best way to reach me is email. I am available for software internships and conversations about the work on this site.</p>
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Let’s build something together</h2>
+          <p class="section-sub">I’m open to software engineering internships, collaborations, and conversations about my projects.</p>
         </div>
-        <div class="contact-card">
-          <a href="mailto:girumgetachew157@gmail.com">girumgetachew157@gmail.com</a>
-          <a href="tel:+19077208245">(907) 720-8245</a>
-          <a href="https://github.com/Girum-Getachew1717" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <p>Anchorage, AK</p>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a class="contact-item" href="mailto:girumgetachew157@gmail.com">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              <div>
+                <span class="contact-label">Email</span>
+                <strong>girumgetachew157@gmail.com</strong>
+              </div>
+            </a>
+            <a class="contact-item" href="tel:+19077208245">
+              <span class="contact-icon" aria-hidden="true">☎</span>
+              <div>
+                <span class="contact-label">Phone</span>
+                <strong>(907) 720-8245</strong>
+              </div>
+            </a>
+            <a class="contact-item" href="https://github.com/Girum-Getachew1717" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon" aria-hidden="true">⌘</span>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <strong>github.com/Girum-Getachew1717</strong>
+              </div>
+            </a>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">◎</span>
+              <div>
+                <span class="contact-label">Location</span>
+                <strong>Anchorage, Alaska</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form">
+            <div class="form-row">
+              <label for="c-name">Name</label>
+              <input id="c-name" name="name" type="text" placeholder="Your name" required>
+            </div>
+            <div class="form-row">
+              <label for="c-email">Email</label>
+              <input id="c-email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-row">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" name="message" rows="4" placeholder="Tell me about the role or project..." required></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">Send Message</button>
+            <p class="form-note" id="form-note" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
@@ -379,10 +605,53 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© <span id="year"></span> Girum Tegegn</p>
-      <a href="#top">Back to top</a>
+      <p>© <span id="year"></span> Girum Tegegn. Built with clean HTML, CSS, and JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Girum-Getachew1717" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:girumgetachew157@gmail.com">Email</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
     </div>
   </footer>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" id="scroll-top" type="button" aria-label="Scroll to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Interactive Portfolio Assistant -->
+  <div class="chat-widget" id="chat-widget">
+    <div class="chat-panel" id="chat-panel" role="dialog" aria-label="Ask about Girum" hidden>
+      <div class="chat-header">
+        <div>
+          <strong>Ask about Girum</strong>
+          <span>Portfolio Assistant</span>
+        </div>
+        <button class="chat-close" id="chat-close" type="button" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-messages" id="chat-messages">
+        <div class="chat-msg bot">
+          Hi! Ask me about Girum’s projects, tech stack, UAA Computer Science coursework, or how to reach him.
+        </div>
+      </div>
+      <div class="chat-quick" id="chat-quick">
+        <button type="button" data-q="What are Girum's strongest projects?">Strongest projects</button>
+        <button type="button" data-q="What is Girum's tech stack?">Tech stack</button>
+        <button type="button" data-q="Tell me about his education">Education</button>
+        <button type="button" data-q="How can I contact Girum?">Contact</button>
+      </div>
+      <form class="chat-input-row" id="chat-form">
+        <input type="text" id="chat-input" placeholder="Ask a question..." autocomplete="off">
+        <button type="submit" aria-label="Send">→</button>
+      </form>
+    </div>
+
+    <button class="chat-fab" id="chat-fab" type="button" aria-expanded="false" aria-controls="chat-panel" aria-label="Open portfolio assistant">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+    </button>
+  </div>
 
   <script src="script.js"></script>
 </body>
